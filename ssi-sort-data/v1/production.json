@@ -4,11 +4,11 @@
   "channel": "production",
   "release": {
     "schemaVersion": 1,
-    "revision": 13,
-    "publishedAt": "2026-11-12T06:19:27Z",
-    "path": "releases/00000013/areas.json",
-    "sha256": "40b1f6fbf4507f7b5de4fcbd35a20b0d17dcc3ffb2d51f064862c14ecc5c0546",
-    "byteLength": 21051,
-    "entryCount": 338
+    "revision": 14,
+    "publishedAt": "2026-12-11T17:21:23Z",
+    "path": "releases/00000014/areas.json",
+    "sha256": "35f52c4a8a25c6eb8c8ad0d588358536ee569c827954684507f382fcbab84a35",
+    "byteLength": 21121,
+    "entryCount": 339
   }
 }
